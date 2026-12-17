@@ -1,0 +1,87 @@
+.daylight,.evening,.day-room{transition:opacity .65s ease}
+.landscape .daylight{opacity:var(--light-level,0)}
+body .landscape .evening{opacity:var(--dusk,0)}
+body[data-phase=Sunrise] .landscape{filter:hue-rotate(-14deg) saturate(.85) brightness(1.04)}
+body.rain .landscape{filter:saturate(.67) contrast(.96)}
+body.rain:not(.night) .menu{color:#211834}
+.settings{gap:4px;align-items:center}
+#now{width:auto;min-width:64px;font:17px Mono,monospace;letter-spacing:-1px}
+#now.override{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:5px}
+#weather[aria-pressed=true] svg{filter:drop-shadow(1px 2px 0 #86ccdd)}
+.notice{position:absolute;z-index:5;top:12%;right:4%;background:#271935;color:#fff0c7;padding:7px 12px;pointer-events:none;font:20px var(--pixel)}
+.notice:empty{display:none}
+.roof [data-place=work]{--x:23.5%}
+.roof [data-place=writing]{--x:38%}
+.roof [data-place=about]{--x:68.5%}
+.roof [data-place=contact]{--x:81%}
+.roof .gate{--x:94%;width:max(48px,var(--prop))}
+.gate .object{height:calc(var(--prop)*1.54);width:calc(var(--prop)*.96)}
+.door-leaf{transform-origin:24px 32px;transition:transform .24s steps(4)}
+.gate:is(.near,.target,:hover,:focus-visible) .door-leaf{transform:scaleX(.36)}
+.lights{position:absolute;bottom:3.7%;height:6.1%;width:min(32vw,460px);left:23%;pointer-events:none}
+.lights svg{position:absolute;width:100%;height:100%;overflow:visible}
+.lights a{position:absolute;transform:translate(-50%,-25%);width:calc(100% / var(--count));height:clamp(26px,4.7vh,55px);display:grid;place-items:center;pointer-events:auto;z-index:1}
+.lights i{width:clamp(7px,1vw,15px);height:43%;background:var(--bulb);border-block:2px solid #472338;box-shadow:inset 2px 0 #ffec8f,inset -2px 0 #32183855,0 0 0 2px #291c32;position:relative}
+.lights i:before{content:'';position:absolute;left:45%;height:5px;width:2px;top:-6px;background:#271734}
+.night .lights i,.lights a:hover i{box-shadow:inset 3px 0 #fff7ac,inset -2px 0 #32203655,0 0 0 2px #35203a,0 0 12px 2px var(--bulb)}
+.lights a:hover i,.lights a:focus-visible i{transform:scale(1.25)}
+.lights a:focus-visible{outline-color:#ffe78b}
+.interior{position:absolute;inset:0 auto 0 0}
+.interior img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.day-room{opacity:var(--inside-day,0)}
+.inside .settings{color:#fff4d6;background:#241630ed;top:2.3%;right:2%;padding:0 8px;box-shadow:0 3px #0f1024}
+.inside :focus-visible{outline-color:#ffee8a}
+.stop.furniture{position:absolute;bottom:auto;justify-content:flex-start;min-width:0}
+.furniture:before{display:none}
+.furniture .label{position:absolute;bottom:100%;font-size:clamp(22px,3.7vh,37px);padding-bottom:.3em}
+.furniture:not([data-place=roof]):not(.near,.target,:hover,:focus-visible) .label{font-size:0}
+.furniture:not([data-place=roof]):not(.near,.target,:hover,:focus-visible) .label i{font-size:clamp(22px,3.7vh,37px);margin-bottom:9px;filter:drop-shadow(1px 1px #17112b)}
+.furniture:is(.near,.target,:hover,:focus-visible) .label{transform:translateY(0)}
+.pan{position:absolute;bottom:3%;z-index:4;font-size:21px;background:#2d1833e6;color:#fff1c5;width:48px;height:44px}
+#west{left:4%}#east{right:4%}
+.secret{position:absolute;cursor:pointer}
+.secret:after{content:'✦';color:#fff3a2;font-size:clamp(14px,2.7vh,28px);position:absolute;right:0;top:0;text-shadow:1px 2px #702d45;animation:gleam 5s infinite}
+@keyframes gleam{0%,77%,100%{opacity:0}85%{opacity:1}}
+.secret:is(.target,:hover,:focus-visible):after{animation:none;opacity:1}
+.camera{left:18.8%;top:34%;width:4.6%;height:5%;min-width:30px;min-height:26px}
+.wall-kite{left:90%;width:8.3%;top:9.5%;height:21%}
+.sound-notes{display:none}
+.playing .sound-notes{display:block;position:absolute;left:73%;top:44%;color:#fff4b9;text-shadow:2px 2px #25152e;font:4vh var(--pixel);animation:notes 1.5s steps(5) infinite}
+@keyframes notes{to{transform:translateY(-30px);opacity:0}}
+.circuit{width:min(30vh,260px);margin:20px auto;display:grid;grid-template-columns:repeat(5,1fr);background:#16374a;gap:2px;border:5px solid #291e3a}
+.circuit span{display:grid;place-items:center;aspect-ratio:1;background:#264957;color:#6cf6ae;font-size:clamp(14px,3vh,26px)}
+.circuit .flag{color:#ffe95e}
+.circuit .brick{background:#b36147;border:3px outset #d6855f}
+.commands{display:flex;justify-content:center;gap:8px}
+.commands button{font:23px var(--pixel);background:#ffe3a9;padding:4px 10px;height:42px;min-width:42px;border:2px solid #301839;box-shadow:0 2px #301839}
+.commands button:last-child[data-run]{background:#7ee6b6}
+.commands button:disabled{opacity:.53;cursor:default}
+.queue{display:block;text-align:center;font:15px Mono,monospace;padding:16px 0}
+@media(max-height:650px){.settings{gap:0}.settings button{height:35px;width:35px}.settings svg{width:19px}.notice{font-size:17px;top:16%}}
+@media(max-aspect-ratio:1/1),(max-width:860px) and (max-aspect-ratio:145/100){
+  main{--prop:clamp(36px,10.5vw,94px);--caption:clamp(17px,4.7vw,30px)}
+  .roof [data-place=work]{--x:8%}
+  .roof [data-place=writing]{--x:25%}
+  .roof [data-place=about]{--x:56%}
+  .roof [data-place=contact]{--x:74%}
+  .roof .gate{--x:92%}
+  .lights{left:29%;width:42%}
+  .notice{top:auto;bottom:2%;left:50%;transform:translateX(-50%);width:max-content;max-width:94%}
+  .settings{top:max(8px,env(safe-area-inset-top));gap:0}
+  #now{font-size:15px}
+}
+@media(max-width:370px){main{--caption:16px}.settings button{height:32px;width:34px}}
+@media(prefers-reduced-motion:reduce){.secret:after{animation:none;opacity:.72}.sound-notes{animation:none!important}}
+main{overflow:clip}
+.interior.rest:after{content:'z Z z';position:absolute;left:85%;top:45%;font:4vh var(--pixel);color:#ffec97;text-shadow:2px 2px #251336;animation:rest 1.55s steps(9) both;pointer-events:none}
+@keyframes rest{from{opacity:1}to{transform:translate(18px,-42px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.interior.rest:after{display:none}}
+@media(max-width:600px){
+  .inside .pan{bottom:11%;width:39px;height:42px}
+  .inside .notice{bottom:2vh}
+  .roof .gate{width:15vw}
+}
+@media(max-height:455px) and (orientation:landscape){
+  .kite span{top:5px}
+  .kite svg{top:14px;width:32px}
+}

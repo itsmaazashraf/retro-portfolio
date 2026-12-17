@@ -2,279 +2,147 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Maaz Ashraf / Lead Backend Engineer</title>
-  <meta name="description" content="Maaz Ashraf, Lead Backend Engineer. Search over 800M+ identities, a request router rebuilt from 1500ms to under 300ms, and the design notes behind them.">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
-  <link rel="manifest" href="favicon/site.webmanifest">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Maaz Ashraf · A rooftop in Lahore</title>
+  <meta name="description" content="Maaz Ashraf is a software engineer in Lahore, Pakistan. Selected projects and notes on systems, decisions, and learning to build software.">
+  <link rel="icon" href="assets/kite.svg">
+  <link rel="preload" href="assets/fonts/jersey-10-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/world.css">
+  <script defer src="assets/world.js"></script>
+  <script defer src="assets/rooftop.js"></script>
+  <script defer src="assets/walk.js"></script>
+  <script defer src="assets/kite.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#content">Skip to content</a>
-
-  <main class="page" id="content">
-    <header class="top" id="top">
-      <p class="crumb"><span class="dot" aria-hidden="true"></span>maaz.career <span class="dim">/ status</span> <span class="accent">running</span></p>
+  <main>
+    <div class="landscape" aria-hidden="true">
+      <img src="assets/art/rooftop.webp" alt="" fetchpriority="high">
+      <img class="daylight" src="assets/art/morning.webp" alt="">
+      <img class="evening" src="assets/art/night.webp" alt="" fetchpriority="low">
+    </div>
+    <nav class="roof" aria-label="Explore the rooftop"><a class="stop" data-place="work" href="#work" aria-haspopup="dialog">
+       <span class="label">Work<i aria-hidden="true"></i></span><svg class="object" viewBox="0 0 36 36" aria-hidden="true" shape-rendering="crispEdges"><rect x="4" y="3" width="27" height="22" fill="#251939"/><rect x="6" y="1" width="23" height="26" fill="#251939"/><rect x="6" y="3" width="23" height="20" fill="#c78566"/><rect x="6" y="3" width="20" height="19" fill="#ffe1a1"/><rect x="6" y="3" width="20" height="2" fill="#fff2c8"/><rect x="6" y="4" width="2" height="18" fill="#fff2c8"/><rect x="8" y="6" width="16" height="14" fill="#251939"/><rect x="9" y="7" width="14" height="11" fill="#18475d"/><g class="monitor"><rect x="9" y="7" width="14" height="11" fill="#11616c"/><path fill="#8bffda" d="M11 9h2v1h1v1h1v1h-1v1h-1v1h-2v-1h1v-1h1v-1h-1v-1h-1Z"/><g class="cursor"><rect x="16" y="13" width="5" height="1" fill="#9fffe0"/></g></g><rect x="27" y="8" width="1" height="6" fill="#945061"/><rect x="27" y="15" width="1" height="2" fill="#945061"/><rect x="21" y="21" width="3" height="1" fill="#188d6d"/><rect x="12" y="23" width="11" height="2" fill="#995052"/><rect x="3" y="25" width="30" height="9" fill="#251939"/><rect x="5" y="26" width="26" height="6" fill="#cc8a68"/><rect x="5" y="26" width="23" height="5" fill="#ffdda0"/><rect x="5" y="26" width="22" height="1" fill="#fff2c8"/><rect x="16" y="28" width="10" height="2" fill="#251939"/><rect x="8" y="28" width="3" height="2" fill="#da4e36"/><path fill="#251939" d="M5 30h18l-2 6H0v-2Z"/><path fill="#fff2c8" d="M6 31h15l-2 3H3Z"/><rect x="6" y="32" width="13" height="1" fill="#bd8578"/><rect x="4" y="34" width="15" height="1" fill="#a86461"/></svg></a><a class="stop" data-place="writing" href="#writing" aria-haspopup="dialog">
+       <span class="label">Writing<i aria-hidden="true"></i></span><svg class="object" viewBox="0 0 36 36" aria-hidden="true" shape-rendering="crispEdges"><rect x="2" y="29" width="30" height="7" fill="#251939"/><rect x="4" y="30" width="26" height="4" fill="#cf5842"/><rect x="6" y="31" width="24" height="2" fill="#ffb870"/><rect x="5" y="24" width="29" height="6" fill="#251939"/><rect x="6" y="25" width="26" height="4" fill="#408781"/><rect x="8" y="26" width="24" height="2" fill="#ffe8af"/><path fill="#251939" d="M1 15H6V13H12V14H15V16H18V15H21V13H28V15H32L35 25H20V27H13V25H0Z"/><path fill="#cf653d" d="M2 17H30L33 24H19V25H14V24H1Z"/><path fill="#fff2c8" d="M4 16H7V15H11V16H14V17H16V24L12 22H3ZM17 17H20V16H23V15H28L31 22H21L17 24Z"/><rect x="6" y="18" width="7" height="1" fill="#c77a57"/><rect x="5" y="20" width="6" height="1" fill="#c77a57"/><rect x="20" y="19" width="7" height="1" fill="#c77a57"/><path fill="#db3246" d="M10 22H13V30L11 28L10 30Z"/><g class="quill"><path fill="#251939" d="M17 22L20 13V10L24 5H26V3L33 1V7H32V10L30 12H28V14L23 16L18 23Z"/><path fill="#47a5ab" d="M21 15V11L25 6L31 3V8L29 10H27L29 11L26 14Z"/><path fill="#a2f7d4" d="M21 14L22 10L26 6L31 4Z"/><path fill="#9e453e" d="M18 22L22 13L28 8L23 15Z"/></g></svg></a><a class="stop" data-place="about" href="#about" aria-haspopup="dialog">
+       <span class="label">About me<i aria-hidden="true"></i></span><svg class="object" viewBox="0 0 36 36" aria-hidden="true" shape-rendering="crispEdges"><path fill="#251939" d="M6 2H30V33H33V36H3V33H6Z"/><rect x="8" y="4" width="20" height="28" fill="#bf623e"/><rect x="8" y="4" width="20" height="2" fill="#ffbd42"/><rect x="8" y="4" width="2" height="26" fill="#ffbd42"/><rect x="9" y="5" width="17" height="1" fill="#fff2c8"/><rect x="10" y="7" width="16" height="22" fill="#251939"/><rect x="11" y="8" width="14" height="20" fill="#97baba"/><rect x="11" y="8" width="14" height="6" fill="#78a2ac"/><path fill="#251939" d="M11 28V24L15 21H20L25 24V28Z"/><path fill="#fff2c8" d="M12 28V25L16 22H20L24 25V28Z"/><rect x="16" y="19" width="4" height="5" fill="#b95d46"/><rect x="14" y="13" width="8" height="8" fill="#efa96f"/><rect x="14" y="15" width="6" height="5" fill="#ffd397"/><path fill="#251939" d="M13 16V13H12V10H15V11H17V10H21V11H23V16H22V18H21V15H18V14H16V15H14V16Z"/><rect x="15" y="16" width="1" height="2" fill="#251939"/><rect x="19" y="16" width="1" height="2" fill="#251939"/><rect x="6" y="33" width="24" height="1" fill="#dc8744"/><g class="heart"><path fill="#251939" d="M22 0h4v1h2v-1h4v2h2v4l-7 6-7-6V2h2Z"/><path fill="#ed4257" d="M22 2h3v1h1v1h2V3h1V2h3v3l-5 5-5-5Z"/><rect x="23" y="3" width="2" height="1" fill="#fff2c8"/></g></svg></a><a class="stop" data-place="contact" href="#contact" aria-haspopup="dialog">
+       <span class="label">Contact<i aria-hidden="true"></i></span><svg class="object" viewBox="0 0 36 36" aria-hidden="true" shape-rendering="crispEdges"><path fill="#251939" d="M14 1h8v2h5v2h3v5h-2v21h2v2h2v3H4v-3h2v-2h2V10H6V5h3V3h5Z"/><rect x="10" y="9" width="16" height="22" fill="#a91e45"/><rect x="10" y="9" width="12" height="22" fill="#ec3f46"/><rect x="11" y="11" width="2" height="18" fill="#ff7751"/><rect x="8" y="6" width="20" height="2" fill="#ed4143"/><rect x="11" y="5" width="14" height="2" fill="#ff7951"/><rect x="15" y="3" width="6" height="2" fill="#f05239"/><rect x="12" y="5" width="6" height="1" fill="#ffcc72"/><rect x="10" y="9" width="16" height="1" fill="#75223b"/><rect x="10" y="29" width="16" height="1" fill="#ffbd42"/><rect x="12" y="13" width="12" height="4" fill="#251939"/><rect x="13" y="17" width="10" height="1" fill="#ff9964"/><rect x="14" y="21" width="8" height="5" fill="#fcbb70"/><rect x="15" y="22" width="6" height="1" fill="#fff2c8"/><rect x="15" y="24" width="4" height="1" fill="#8f4141"/><rect x="8" y="32" width="20" height="1" fill="#a83842"/><rect x="6" y="34" width="24" height="1" fill="#523051"/><g class="letter"><rect x="11" y="7" width="14" height="10" fill="#251939"/><rect x="12" y="8" width="12" height="8" fill="#fff2c8"/><path fill="#ba6653" d="M12 8L18 12L24 8V10L18 14L12 10Z"/></g><rect x="12" y="16" width="12" height="1" fill="#251939"/></svg></a><a class="stop gate" data-place="room" href="#room"><span class="label">Room<i></i></span>
+  <svg class="object" viewBox="0 0 32 52" aria-hidden="true" shape-rendering="crispEdges">
+  <path fill="#24162e" d="M2 52V5H0V1H32V5H30V52Z"/>
+  <path fill="#994335" d="M4 51V5H28V51Z"/><path fill="#f79a51" d="M2 2H30V4H2ZM4 5H6V50H4Z"/>
+  <path fill="#361e34" d="M7 51V7H25V51Z"/><path fill="#ffcd6a" d="M8 50V8H24V50Z"/>
+  <g class="door-leaf">
+   <path fill="#ae5136" d="M8 50V8H24V50Z"/>
+   <path fill="#5e2934" d="M9 10H23V24H9ZM10 28H22V47H10Z"/>
+   <path fill="#ee8651" d="M11 30H21V46H11Z"/><path fill="#943937" d="M12 31H21V46H12Z"/>
+   <path fill="#ffd36c" d="M10 11H22V23H10Z"/>
+   <path fill="#ffedb7" d="M10 11H15V16H10ZM17 11H22V16H17Z"/>
+   <path fill="#5c2b39" d="M15 10H17V24H15ZM9 16H23V18H9Z"/>
+   <path fill="#321d36" d="M8 25H13V29H8Z"/><path fill="#ffd853" d="M9 25H12V28H9Z"/>
+  </g>
+  <path fill="#ffbf6a" d="M5 50H27V51H5Z"/>
+  </svg></a></nav>
+    <div class="lights" role="group" style="--count:5" aria-label="Milestone lanterns">
+  <svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 2Q50 22 100 2" fill="none" stroke="#241734" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+  <a href="#year-2020" style="left:10%;top:28%;--bulb:#fd7250" aria-label="2020 · Lahore campus" title="2020 · Lahore campus"><i></i></a><a href="#year-2021" style="left:30%;top:52%;--bulb:#ffc346" aria-label="2021 · My first engineering role" title="2021 · My first engineering role"><i></i></a><a href="#year-2022" style="left:50%;top:60%;--bulb:#58c8ae" aria-label="2022 · Finding a time" title="2022 · Finding a time"><i></i></a><a href="#year-2023" style="left:70%;top:52.00000000000001%;--bulb:#f685a0" aria-label="2023 · A much bigger index" title="2023 · A much bigger index"><i></i></a><a href="#year-2026" style="left:90%;top:27.999999999999996%;--bulb:#f9be45" aria-label="2026 · The other end of the line" title="2026 · The other end of the line"><i></i></a></div>
+    <section class="interior" hidden aria-label="Maaz’s room">
+  <img src="assets/art/den.webp" alt="">
+  <img class="day-room" src="assets/art/morningRoom.webp" alt="">
+  <nav aria-label="Explore the room"><a class="stop furniture" data-place="roof" href="#roof" style="--x:7.8%;top:20%;width:12%;height:52%">
+      <span class="label">Rooftop<i aria-hidden="true"></i></span></a><a class="stop furniture" data-place="shelf" href="#shelf" style="--x:23.5%;top:23%;width:14%;height:48%">
+      <span class="label">Shelf<i aria-hidden="true"></i></span></a><a class="stop furniture" data-place="puzzle" href="#puzzle" style="--x:48%;top:44%;width:11%;height:14%">
+      <span class="label">Computer<i aria-hidden="true"></i></span></a><a class="stop furniture" data-place="radio" href="#radio" style="--x:69.5%;top:47%;width:13%;height:12%">
+      <span class="label">Radio<i aria-hidden="true"></i></span></a><a class="stop furniture" data-place="bed" href="#bed" style="--x:88%;top:51%;width:18%;height:23%">
+      <span class="label">Rest<i aria-hidden="true"></i></span></a></nav>
+  <a class="secret wall-kite" href="#horizon" aria-label="Inspect the kite on the wall"></a>
+  <a class="secret camera" href="#first-question" aria-label="Look behind the camera"></a>
+  <span class="sound-notes" aria-hidden="true">♪ ♫</span>
+</section>
+    <canvas aria-hidden="true"></canvas>
+    <button id="west" class="pan" aria-label="Walk left" hidden>◀</button>
+    <button id="east" class="pan" aria-label="Walk right" hidden>▶</button>
+    <div class="notice" role="status"></div>
+    <div class="menu">
       <h1>Maaz Ashraf</h1>
-      <p class="role">Lead Backend Engineer. Search, routing, onboarding, platform infrastructure.</p>
-
-      <div class="bio">
-        <div class="bio-tabs" role="tablist" aria-label="Biography">
-          <button type="button" role="tab" id="tab-promo" aria-controls="bio-promo" aria-selected="true">promotional bio</button>
-          <button type="button" role="tab" id="tab-real" aria-controls="bio-real" aria-selected="false" tabindex="-1">real bio</button>
-        </div>
-        <p class="bio-panel" id="bio-promo" role="tabpanel" aria-labelledby="tab-promo">
-          Lead Backend Engineer at Revcloud / Alyson.ai. Owns search over 800M+ identities, rebuilt the request router from 1500ms to under 300ms, and shipped enrichment work tied to $300K+ in additional quarterly revenue. Works mostly in Node.js, TypeScript, Python, AWS and Elasticsearch.
-        </p>
-        <p class="bio-panel" id="bio-real" role="tabpanel" aria-labelledby="tab-real" hidden>
-          I like the part of a product nobody sees until it gets slow. Most of my work is making a request go somewhere, find something, and come back before anyone notices it left.
-        </p>
-      </div>
-
-      <ul class="headline" aria-label="Headline numbers">
-        <li><a href="#MA-007"><b>800M+</b> identities, &lt;500ms search</a></li>
-        <li><a href="#MA-008"><b>1500 &rarr; &lt;300ms</b> request router</a></li>
-        <li><a href="#MA-006"><b>+30%</b> lead submissions</a></li>
-        <li><a href="#MA-006"><b>$300K+</b> extra revenue per quarter</a></li>
-      </ul>
-
-      <nav class="links" aria-label="Contact">
-        <a href="mailto:itsmaazashraf@gmail.com">email</a>
-        <a href="https://www.linkedin.com/in/maaz-ashraf" target="_blank" rel="noreferrer">linkedin</a>
-        <a href="https://github.com/itsmaazashraf" target="_blank" rel="noreferrer">github</a>
-        <a href="https://drive.google.com/file/d/1VfCtjjla1OJCRzOqSlPXobeRNlPxDe8W/view?usp=drive_link" target="_blank" rel="noreferrer">resume.pdf</a>
-      </nav>
-
-      <p class="start">
-        <span class="dim">start here &rarr;</span>
-        hiring? the <a href="#trace">trace</a> and the <a href="https://drive.google.com/file/d/1VfCtjjla1OJCRzOqSlPXobeRNlPxDe8W/view?usp=drive_link" target="_blank" rel="noreferrer">resume</a>.
-        engineer? the <a href="#notes">design notes</a>.
-        just curious? <a href="#race">fire a request</a>.
-      </p>
-    </header>
-
-    <section class="section" id="trace" aria-labelledby="trace-h">
-      <h2 id="trace-h"><span class="num">01</span> <b>trace</b> <span class="dim">the whole career as one request</span></h2>
-      <div class="trace">
-        <div class="waterfall" id="waterfall">
-          <div class="axis">
-            <div class="axis-label">span</div>
-            <div class="ticks" id="ticks"></div>
-          </div>
-          <div class="rows" id="rows" role="tree" aria-label="Career trace"></div>
-          <p class="hint">click a span &middot; <kbd>&uarr;</kbd> <kbd>&darr;</kbd> move &middot; <kbd>&larr;</kbd> <kbd>&rarr;</kbd> collapse / expand</p>
-        </div>
-        <aside class="detail" id="detail" aria-live="polite"></aside>
-      </div>
-      <noscript><p class="dim">The trace needs JavaScript. Everything in it is also in the design notes below.</p></noscript>
-    </section>
-
-    <section class="section" id="race" aria-labelledby="race-h">
-      <h2 id="race-h"><span class="num">02</span> <b>fire a request</b> <span class="dim">the router, before and after</span></h2>
-      <p class="lede">The intelligent router sits on the hot path of every request. I rebuilt it on Lambda, ElastiCache, EventBridge and CloudWatch. Send it some traffic and watch both versions at real speed.</p>
-
-      <div class="race" id="raceBox">
-        <div class="controls">
-          <button type="button" id="fire1">fire 1 request</button>
-          <button type="button" id="fire20">fire 20</button>
-          <button type="button" id="raceReset" class="ghost">reset</button>
-        </div>
-
-        <div class="lanes">
-          <div class="lane" data-lane="v1">
-            <div class="lane-label">v1 <span class="dim">before</span></div>
-            <div class="lane-track"><div class="lane-ink"></div></div>
-            <div class="lane-stats" aria-live="off">n 0</div>
-          </div>
-          <div class="lane" data-lane="v2">
-            <div class="lane-label">v2 <span class="dim">after</span></div>
-            <div class="lane-track"><div class="lane-ink"></div></div>
-            <div class="lane-stats" aria-live="off">n 0</div>
-          </div>
-          <div class="lane lane-axis" aria-hidden="true">
-            <div></div>
-            <div class="ms-axis" id="msAxis"></div>
-            <div></div>
-          </div>
-        </div>
-
-        <p class="verdict" id="verdict" aria-live="polite">Nothing fired yet.</p>
-      </div>
-      <p class="fine">Simulated. Each latency is sampled around the measured numbers (about 1500ms before, under 300ms after) and played back in real time. More in <a href="#MA-008">MA-008</a>.</p>
-    </section>
-
-    <section class="section" id="notes" aria-labelledby="notes-h">
-      <h2 id="notes-h"><span class="num">03</span> <b>design notes</b> <span class="dim">numbered in the order they happened</span></h2>
-      <p class="lede">One note per system, newest first. Dates inside a role are approximate.</p>
-
-      <ol class="notes" reversed>
-        <li id="MA-012">
-          <details>
-            <summary><span class="id">MA-012</span><span class="date">2023&ndash;now</span><span class="t">Release pipelines you can roll back</span><span class="res"></span></summary>
-            <dl class="note-body">
-              <dt>where</dt><dd>Revcloud / Alyson.ai</dd>
-              <dt>built</dt><dd>CI/CD pipelines and infrastructure automation with CloudFormation and GitHub Actions.</dd>
-              <dt>result</dt><dd>More reliable releases and safer rollbacks.</dd>
-              <dt>stack</dt><dd>CloudFormation, GitHub Actions, AWS</dd>
-            </dl>
-          </details>
-        </li>
-        <li id="MA-011">
-          <details>
-            <summary><span class="id">MA-011</span><span class="date">2025</span><span class="t">An Athena-backed data access layer</span><span class="res"></span></summary>
-            <dl class="note-body">
-              <dt>where</dt><dd>Revcloud / Alyson.ai</dd>
-              <dt>built</dt><dd>Low-latency querying and dynamic dataset generation over structured data in S3.</dd>
-              <dt>used by</dt><dd>Product and reporting workflows.</dd>
-              <dt>stack</dt><dd>Athena, S3</dd>
-            </dl>
-          </details>
-        </li>
-        <li id="MA-010">
-          <details>
-            <summary><span class="id">MA-010</span><span class="date">2025</span><span class="t">People and geo-location search</span><span class="res">&minus;70% latency</span></summary>
-            <dl class="note-body">
-              <dt>where</dt><dd>Revcloud / Alyson.ai</dd>
-              <dt>built</dt><dd>A large-scale search engine indexing 80M+ people and 100M+ geo-locations.</dd>
-              <dt>result</dt><dd>Search latency down 70%. Contributed to a 20% lift in conversions.</dd>
-              <dt>stack</dt><dd>Elasticsearch</dd>
-            </dl>
-          </details>
-        </li>
-        <li id="MA-009">
-          <details>
-            <summary><span class="id">MA-009</span><span class="date">2024&ndash;25</span><span class="t">AI-assisted CSV onboarding and schema mapping</span><span class="res">30+ connectors</span></summary>
-            <dl class="note-body">
-              <dt>where</dt><dd>Revcloud / Alyson.ai</dd>
-              <dt>built</dt><dd>Led the platform: CSV ingestion, AI-assisted schema mapping, and automated connectors across Google Ads, Google Drive, Meta, Salesforce and FreshSales.</dd>
-              <dt>result</dt><dd>30+ connectors shipped. Manual onboarding work down 70%.</dd>
-            </dl>
-          </details>
-        </li>
-        <li id="MA-008">
-          <details>
-            <summary><span class="id">MA-008</span><span class="date">2024</span><span class="t">Rebuilding the intelligent router</span><span class="res">1500 &rarr; &lt;300ms</span></summary>
-            <dl class="note-body">
-              <dt>where</dt><dd>Revcloud / Alyson.ai</dd>
-              <dt>problem</dt><dd>A mission-critical router on the request path took around 1500ms to execute.</dd>
-              <dt>built</dt><dd>Rearchitected it on Lambda, ElastiCache, EventBridge and CloudWatch.</dd>
-              <dt>result</dt><dd>Execution time under 300ms, an 80%+ cut. Race both versions in <a href="#race">02</a>.</dd>
-              <dt>stack</dt><dd>Lambda, ElastiCache, EventBridge, CloudWatch</dd>
-            </dl>
-          </details>
-        </li>
-        <li id="MA-007">
-          <details>
-            <summary><span class="id">MA-007</span><span class="date">2023&ndash;25</span><span class="t">Search across 800M+ identities</span><span class="res">&lt;500ms</span></summary>
-            <dl class="note-body">
-              <dt>where</dt><dd>Revcloud / Alyson.ai</dd>
-              <dt>built</dt><dd>Owned the search architecture for a platform managing 800M+ identities, with Elasticsearch-based retrieval.</dd>
-              <dt>result</dt><dd>Sub-500ms responses at that scale.</dd>
-              <dt>stack</dt><dd>Elasticsearch, Node.js, AWS</dd>
-            </dl>
-          </details>
-        </li>
-        <li id="MA-006">
-          <details>
-            <summary><span class="id">MA-006</span><span class="date">2023&ndash;24</span><span class="t">Profile enrichment on the identity graph</span><span class="res">+$300K / quarter</span></summary>
-            <dl class="note-body">
-              <dt>where</dt><dd>Revcloud / Alyson.ai</dd>
-              <dt>built</dt><dd>A system on top of the company identity graph that detects unconverted users and enriches their profiles.</dd>
-              <dt>result</dt><dd>+30% lead submissions, +20% conversion rate, +15% revenue per click, and $300K+ in additional quarterly revenue.</dd>
-            </dl>
-          </details>
-        </li>
-        <li id="MA-005">
-          <details>
-            <summary><span class="id">MA-005</span><span class="date">2023</span><span class="t">MongoDB aggregation tuning</span><span class="res">50%+ faster</span></summary>
-            <dl class="note-body">
-              <dt>where</dt><dd>Nextbridge</dd>
-              <dt>built</dt><dd>Reworked aggregation pipelines over large user and transaction datasets, and raised automated test coverage with Jest and SuperTest.</dd>
-              <dt>result</dt><dd>Aggregations more than 50% faster. Test coverage up 25%.</dd>
-              <dt>stack</dt><dd>MongoDB, Jest, SuperTest</dd>
-            </dl>
-          </details>
-        </li>
-        <li id="MA-004">
-          <details>
-            <summary><span class="id">MA-004</span><span class="date">2022&ndash;23</span><span class="t">A scheduling engine and an attendance bot</span><span class="res"></span></summary>
-            <dl class="note-body">
-              <dt>where</dt><dd>Nextbridge</dd>
-              <dt>built</dt><dd>A Calendly-style scheduling system and an attendance automation bot.</dd>
-              <dt>result</dt><dd>Less operational friction for hybrid and remote teams.</dd>
-            </dl>
-          </details>
-        </li>
-        <li id="MA-003">
-          <details>
-            <summary><span class="id">MA-003</span><span class="date">2022&ndash;23</span><span class="t">An enterprise HR automation platform</span><span class="res"></span></summary>
-            <dl class="note-body">
-              <dt>where</dt><dd>Nextbridge</dd>
-              <dt>built</dt><dd>Led the backend end to end: resume filtering, candidate tracking, interview scheduling and internal coordination. Modular APIs and service workflows for a multi-portal SaaS, integrated with Twilio, SendGrid, Stripe, HubSpot and Webflow.</dd>
-              <dt>shipped on</dt><dd>AWS (EC2, S3, Lambda, CloudWatch), with CI/CD automated in GitHub Actions.</dd>
-              <dt>stack</dt><dd>Node.js, NestJS, MongoDB, AWS</dd>
-            </dl>
-          </details>
-        </li>
-        <li id="MA-002">
-          <details>
-            <summary><span class="id">MA-002</span><span class="date">2021&ndash;22</span><span class="t">Real-time chat and a support bot for Swvl</span><span class="res"></span></summary>
-            <dl class="note-body">
-              <dt>where</dt><dd>TDC (The Dev Corporate)</dd>
-              <dt>built</dt><dd>Chatbot and real-time communication services for the Swvl platform.</dd>
-              <dt>result</dt><dd>Faster support and more automated workflows.</dd>
-            </dl>
-          </details>
-        </li>
-        <li id="MA-001">
-          <details>
-            <summary><span class="id">MA-001</span><span class="date">2021&ndash;22</span><span class="t">Rewards and redemption for Peoppl</span><span class="res"></span></summary>
-            <dl class="note-body">
-              <dt>where</dt><dd>TDC (The Dev Corporate)</dd>
-              <dt>built</dt><dd>Core modules for an employee engagement platform: gifting, an internal e-store, digital certificates, inventory and notifications, plus transactional workflows for reward redemption.</dd>
-            </dl>
-          </details>
-        </li>
-      </ol>
-    </section>
-
-    <section class="section" id="facts" aria-labelledby="facts-h">
-      <h2 id="facts-h"><span class="num">04</span> <b>facts</b> <span class="dim">some of these are true</span></h2>
-      <ul class="facts">
-        <li>His p99 is other people's p50.</li>
-        <li>Believes every slow endpoint has a cache it hasn't met yet.</li>
-        <li>Has never met a CSV whose headers he couldn't map. Has met several he wishes he hadn't.</li>
-        <li>Once cut a router's execution time by 80%. Has been insufferable about it ever since (see <a href="#race">02</a>).</li>
-        <li>Reads CloudWatch dashboards for fun.</li>
-      </ul>
-    </section>
-
-    <section class="section" id="errata" aria-labelledby="errata-h">
-      <h2 id="errata-h"><span class="num">05</span> <b>errata</b> <span class="dim">after Knuth</span></h2>
-      <p>If you find a real technical error in any design note, <a href="mailto:itsmaazashraf@gmail.com?subject=Errata">email me</a>. The first person to report each one gets a coffee on me, and their name goes here.</p>
-      <p class="dim">found so far: 0</p>
-    </section>
-
-    <section class="section" id="contact" aria-labelledby="contact-h">
-      <h2 id="contact-h"><span class="num">06</span> <b>standing invitation</b></h2>
-      <p>I'm always glad to talk about search at scale, latency budgets, event-driven systems on AWS, and getting messy data into clean schemas.</p>
-      <p>Email is best. Tell me what you're building and what's slow.</p>
-      <dl class="contact">
-        <dt>email</dt><dd><a href="mailto:itsmaazashraf@gmail.com">itsmaazashraf@gmail.com</a></dd>
-        <dt>linkedin</dt><dd><a href="https://www.linkedin.com/in/maaz-ashraf" target="_blank" rel="noreferrer">linkedin.com/in/maaz-ashraf</a></dd>
-        <dt>github</dt><dd><a href="https://github.com/itsmaazashraf" target="_blank" rel="noreferrer">github.com/itsmaazashraf</a></dd>
-        <dt>resume</dt><dd><a href="https://drive.google.com/file/d/1VfCtjjla1OJCRzOqSlPXobeRNlPxDe8W/view?usp=drive_link" target="_blank" rel="noreferrer">PDF</a></dd>
-      </dl>
-    </section>
-
-    <footer class="foot">
-      <span>this page: <b id="weight">&hellip;</b>, no frameworks, no trackers, rendered in <b id="renderTime">&hellip;</b> in your browser.</span>
-      <span><a href="#top">back to top</a></span>
-    </footer>
+      <p>Software engineer in Lahore</p>
+      <div class="keys"><span><kbd>←</kbd> <kbd>→</kbd> Walk</span><span><kbd>E</kbd> Open</span><span><kbd>Space</kbd> Jump</span></div>
+      <div class="touch-hint">Tap an object to walk over</div>
+    </div>
+    <div class="settings">
+      <button id="sound" aria-label="Play music" aria-pressed="false"><svg class="muted" viewBox="0 0 17 17" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M1 6H4V5H5V4H6V3H7V2H8V15H7V14H6V13H5V12H4V11H1Z"/><path stroke="currentColor" stroke-width="1.6" d="M10 6L15 11M15 6L10 11"/></svg><svg class="music" viewBox="0 0 17 17" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M1 6H4V5H5V4H6V3H7V2H8V15H7V14H6V13H5V12H4V11H1ZM10 6H11V7H12V10H11V11H10ZM12 3H13V4H14V5H15V7H16V10H15V12H14V13H13V14H12V12H13V10H14V7H13V5H12Z"/></svg></button>
+      <button id="weather" aria-label="Change weather"><svg class="rain" viewBox="0 0 17 17" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M1 6H3V4H5V2H11V4H13V6H16V10H1Z M2 12H4V15H2Z M7 13H9V16H7Z M12 12H14V15H12Z"/></svg></button>
+      <button id="time" aria-label="Switch to night"><svg class="moon" viewBox="0 0 17 17" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M7 1H10V2H8V7H9V9H11V10H15V9H16V12H15V13H14V14H12V15H6V14H4V13H3V12H2V10H1V6H2V4H3V3H4V2H7Z"/><path fill="currentColor" d="M13 1H14V3H16V4H14V6H13V4H11V3H13Z"/></svg><svg class="sun" viewBox="0 0 17 17" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M8 0H10V3H8ZM8 14H10V17H8ZM0 8H3V10H0ZM14 8H17V10H14ZM2 2H4V4H2ZM13 2H15V4H13ZM2 13H4V15H2ZM13 13H15V15H13ZM7 4H11V5H12V6H13V11H12V12H11V13H6V12H5V11H4V6H5V5H7Z"/></svg></button>
+      <button id="now" title="Use Lahore time and automatic weather" aria-label="Use Lahore time and automatic weather"></button>
+    </div>
+    <button class="kite" aria-label="Drag me to fly the kite. Use arrow keys to steer or press Enter to change its color.">
+     <span aria-hidden="true">drag me<svg viewBox="0 0 57 28" fill="none"><path stroke="currentColor" stroke-width="1.6" d="M55 2Q46 25 5 19M12 13L4 19L11 26"/></svg></span>
+    </button>
+    <button class="cat" aria-label="Pet the rooftop cat"></button>
+    <button class="player" aria-label="Jump. Move with left and right arrows or A and D. Press E to open a nearby object."></button>
+    <span class="sr" role="status"></span>
+    <noscript><p>Maaz Ashraf · <a href="mailto:itsmaazashraf@gmail.com">itsmaazashraf@gmail.com</a></p></noscript>
   </main>
-
-  <script src="script.js"></script>
+  <dialog aria-labelledby="title">
+    <button id="close" aria-label="Close"><svg class="close" viewBox="0 0 17 17" shape-rendering="crispEdges" aria-hidden="true"><path stroke="currentColor" stroke-width="2" d="M3 3L14 14M3 14L14 3"/></svg></button>
+    <article tabindex="0" aria-labelledby="title"></article>
+  </dialog>
+  <template id="page-work"><h2 id="title">Work</h2><div class="entries"><a href="#conversational-ai"><small>Stealth Mode Startup</small>Chat and voice intake</a><a href="#identity-search"><small>Revcloud · Alyson.ai</small>Searching 800M+ records</a><a href="#data-onboarding"><small>Revcloud · Alyson.ai</small>Mapping messy CSVs</a><a href="#request-routing"><small>Revcloud · Alyson.ai</small>A faster request router</a><a href="#interview-scheduling"><small>Nextbridge</small>Scheduling interviews</a><a href="#reward-redemption"><small>The Dev Corporate</small>Redeeming a reward</a></div>
+  <h3>Experience</h3><p><small>Jun 2026 — Present</small>Stealth Mode Startup · Lead Software Engineer</p><p><small>Sep 2023 — Jun 2026</small>Revcloud · Alyson.ai · Lead Software Engineer</p><p><small>Jul 2022 — Aug 2023</small>Nextbridge · Senior Software Engineer</p><p><small>Jan 2021 — Jul 2022</small>The Dev Corporate · Software Engineer</p></template><template id="page-writing"><h2 id="title">Writing</h2><div class="entries"><a href="#permission"><small>Engineering</small>An answer isn’t always permission</a><a href="#first-question"><small>Education</small>The cost of asking a first question</a><a href="#reversible-decisions"><small>Decisions</small>What would it take to change my mind?</a></div></template><template id="page-about"><h2 id="title">About me</h2><h3>The work</h3><p>I’m a lead software engineer in Lahore. I studied computer science at COMSATS University Islamabad, Lahore Campus, and started working as an engineer in 2021.</p><p>I’ve built systems for searching hundreds of millions of records and software that helps people get an interview on the calendar. I like both kinds of problems. In either case, someone is waiting on the other side of a decision I made.</p><h3>What I’m curious about</h3><p>I’m interested in the way a choice changes when the constraints change. That’s part of what draws me to distributed systems, game theory and building products of my own.</p><p>I want the freedom to choose the problems I spend years working on. Building something useful enough to earn that independence is one of my long-term ambitions.</p><h3>Where I’d like to help</h3><p>I’ve had the chance to help classmates and junior engineers find their footing. Sometimes the most useful thing I can do is notice someone struggling and offer to sit with them before they have to ask.</p><p>I want more young people in Pakistan to be able to compete with the best engineers anywhere, regardless of where they start. I’m still working out what I can build that would make that easier.</p></template><template id="page-contact"><h2 id="title">Contact</h2><p>Have something in mind? Send me a note.</p>
+    <p><a href="mailto:itsmaazashraf@gmail.com">itsmaazashraf@gmail.com</a></p>
+    <p><a href="https://www.linkedin.com/in/maaz-ashraf">LinkedIn ↗</a></p></template><template id="page-conversational-ai"><a class="back" href="#work">← Work</a>
+      <h2 id="title">Chat and voice intake</h2>
+      <small>Stealth Mode Startup</small><h3>The problem</h3><p>People rarely answer questions in the order a form expects. One reply might cover the next three questions, correct an earlier answer, and leave out the one detail we actually need.</p><p>I led the engineering work on a chat and voice intake system. We wanted the conversation to move forward without asking people to repeat themselves.</p><h3>Which answers can we reuse?</h3><p>I built a dictionary of facts and a resolver that uses a language model to match a question to what the person has already said. When the information is missing, the system can ask for it in plain language.</p><p>A declaration is different. Even when the likely answer looks obvious, the person has to make it. I put that boundary into the application rules. That costs us an extra turn in some conversations, and it’s a trade I’m happy to make.</p><h3>Testing the conversation</h3><p>I built a replay tool so we could run earlier conversations through the resolver again. It gave us a way to check a change against the same inputs, including the moments when the right thing to do was ask.</p><p>Voice added a different constraint. Silence makes people wonder if the call has dropped. An early acknowledgement brought the time to the first spoken word down to 0.9 seconds. That measures how long someone waits to hear us, separately from how long the full answer takes.</p></template><template id="page-identity-search"><a class="back" href="#work">← Work</a>
+      <h2 id="title">Searching 800M+ records</h2>
+      <small>Revcloud · Alyson.ai</small><h3>Waiting for a result</h3><p>Eight hundred million is a useful number for understanding the size of the platform. The person typing a query has a simpler question. How long until I can see the results and try the next idea?</p><p>At Revcloud, I owned the search architecture and built the retrieval system with Elasticsearch. We brought response times below 500 milliseconds.</p><h3>What an index buys you</h3><p>A search index lets you do some of the work before the person asks a question. For example, you can break a name into searchable terms once, when you write the record. At query time you already have a way to look up the records that match a term.</p><p>The price is another representation of your data to maintain. When someone corrects a record, there’s a second question to answer. When will that correction be visible in search?</p><h3>What I’d measure</h3><p>I’d put the time it takes a change to appear in search next to the time it takes a query to run. Both clocks matter to someone who has just fixed a record and is searching for it again.</p></template><template id="page-data-onboarding"><a class="back" href="#work">← Work</a>
+      <h2 id="title">Mapping messy CSVs</h2>
+      <small>Revcloud · Alyson.ai</small><h3>A small, recurring job</h3><p>Two files can contain almost the same information and still require someone to match each column by hand. A header like “state” might describe an address in one file and the status of an order in another.</p><p>At Revcloud I led development of a platform that used AI to map incoming CSV columns to the fields our systems understood.</p><h3>The cost of a plausible guess</h3><p>An obviously broken import is easy to spot. A successful import with the wrong values in the right-looking columns can travel a long way before anyone notices.</p><p>That’s why I’d rather have a person settle one genuinely ambiguous column than spend their time confirming fifty obvious ones. The useful question is where their judgment changes the outcome.</p><h3>The result</h3><p>The platform reduced manual intervention by 70%. We supported more than 30 automated connectors, including Google Drive, Salesforce and Meta. The number I care about most here is the reduction in work people had to repeat.</p></template><template id="page-request-routing"><a class="back" href="#work">← Work</a>
+      <h2 id="title">A faster request router</h2>
+      <small>Revcloud · Alyson.ai</small><h3>A delay on every request</h3><p>A router sits in front of the work someone is actually waiting for. In this case it was taking a second and a half just to decide where the request should go.</p><h3>The change</h3><p>I reworked the router using AWS Lambda, ElastiCache, CloudWatch and EventBridge. Execution dropped from 1,500 milliseconds to under 300.</p><p>A cache makes one decision especially important. How long would we be comfortable routing on the previous version of a rule? For a preference, a short delay might be fine. If the rule switches off a broken destination, the same delay can prolong an incident.</p><h3>The question I’d start with</h3><p>Which decisions have to happen while a person is waiting? It’s worth answering that before trying to make every individual step faster.</p></template><template id="page-interview-scheduling"><a class="back" href="#work">← Work</a>
+      <h2 id="title">Scheduling interviews</h2>
+      <small>Nextbridge</small><h3>The handoff</h3><p>Once a recruiter finds someone they want to interview, there’s a small coordination problem. The candidate needs a time, the interviewer needs context, and the rest of the team needs to know what’s been arranged.</p><h3>What I built</h3><p>I led backend development for an internal recruitment platform at Nextbridge. It covered résumé filtering, candidate tracking and coordination. I also built a scheduling system so the team could arrange interviews with less reliance on third-party tools.</p><h3>What makes it worth owning?</h3><p>Building a scheduler means taking responsibility for everything from conflicting bookings to rescheduling. The reason to take that on here was the work around the booking. The recruiting team could see where an interview fit into the rest of the hiring process.</p></template><template id="page-reward-redemption"><a class="back" href="#work">← Work</a>
+      <h2 id="title">Redeeming a reward</h2>
+      <small>The Dev Corporate</small><h3>The last gift in the store</h3><p>Imagine two colleagues trying to redeem their points for the last item in a company store. Both saw it in stock. Both clicked the button. Only one of them can get it.</p><p>At The Dev Corporate I worked on Peoppl, an employee recognition platform. I built backend modules for gifting, the internal store and digital certificates, including the transactions behind redemptions.</p><h3>Where the transaction ends</h3><p>The stock count and the redemption belong together. If the last item has already gone, the second person should keep their points. And if a redemption succeeds, the next person should see that the item is gone.</p><p>A notification has different rules. A failed message is a reason to try sending the receipt again. Running the whole purchase again could charge someone twice.</p><h3>A test worth writing</h3><p>I’d start by giving the store one item and sending two requests at the same time. Then I’d check all three records. One redemption, zero stock, and the unsuccessful customer’s balance untouched.</p></template><template id="page-permission"><a class="back" href="#writing">← Writing</a>
+      <h2 id="title">An answer isn’t always permission</h2>
+      <small>Engineering</small><p>Imagine telling a travel assistant, “I usually take the cheapest flight.” A minute later, it finds a cheap ticket with a nine-hour layover. Should it book it?</p><p>I’d be glad it remembered my preference. I’d be annoyed if it spent my money.</p><p>The tricky part is that the assistant could understand me perfectly and still make the wrong move. It knows something about me. I haven’t given it permission to act.</p><h3>Two separate questions</h3><p>When I think about an AI workflow, I find it useful to write down two questions. What does the system know? What is it allowed to do with that knowledge?</p><p>For a search, the answer might be easy. Put the cheaper flights first. For a purchase, show me the fare, the layover and the refund terms. Then wait.</p><p>You can keep improving the model’s ability to understand preferences for years. You’d still want the second question written down somewhere outside the model.</p></template><template id="page-first-question"><a class="back" href="#writing">← Writing</a>
+      <h2 id="title">The cost of asking a first question</h2>
+      <small>Education</small><p>“Let me know if you need help” is a sincere offer. It also gives the person who’s stuck another decision to make. Is this a reasonable thing to ask, or am I supposed to know it already?</p><p>That’s a surprisingly expensive decision when you’re new. You don’t know how long the task should take. You don’t know who’s busy. You may still be trying to work out whether you belong in the room.</p><h3>A smaller invitation</h3><p>I prefer something specific. “I have fifteen minutes. Want to walk me through what you’ve tried?”</p><p>Now there’s a time, a starting point and a way to accept without having to explain why you need help. The person who ran into the problem can keep the keyboard.</p><p>I think about this when I think about education in Pakistan. A lot of opportunity comes from having someone nearby who can make an unfamiliar thing feel learnable. I’d like more students to have that person in their corner.</p></template><template id="page-reversible-decisions"><a class="back" href="#writing">← Writing</a>
+      <h2 id="title">What would it take to change my mind?</h2>
+      <small>Decisions</small><p>Suppose I’m choosing between a scheduled job and a queue. I could compare features for a day and still have no idea which one the product needs.</p><p>One question usually gets me further. What would I have to learn for my choice to change?</p><p>If a customer can wait an hour, a scheduled job might be enough. If one bad item keeps hundreds of other people waiting, I want to handle those failures independently. If I don’t know which problem I have, I can run a small batch with a deliberately broken item and watch what happens.</p><h3>The cost of being wrong</h3><p>I’d also like to know what it would cost to switch later. If I can keep the work itself separate from the code that starts it, I can change the trigger without rewriting the job.</p><p>Sometimes the best use of the next hour is making a decision cheaper to reverse. Then I can get on with finding out whether it was any good.</p></template>
+  <template id="page-shelf">
+  <h2 id="title">On my shelf</h2>
+  <p>Each little light on the rooftop marks a year that changed what I was building.</p>
+  <div class="entries"><a href="#year-2020"><small>2020</small>Lahore campus</a><a href="#year-2021"><small>2021</small>My first engineering role</a><a href="#year-2022"><small>2022</small>Finding a time</a><a href="#year-2023"><small>2023</small>A much bigger index</a><a href="#year-2026"><small>2026</small>The other end of the line</a></div>
+</template>
+<template id="page-year-2020">
+  <a href="#shelf" class="back">← All milestones</a><small>2020</small>
+  <h2 id="title">Lahore campus</h2><p>I completed my computer science degree at COMSATS in Lahore. One part of university that stayed with me was helping classmates get comfortable with a computer.</p><p><a href="#first-question">On helping someone get started →</a></p>
+</template><template id="page-year-2021">
+  <a href="#shelf" class="back">← All milestones</a><small>2021</small>
+  <h2 id="title">My first engineering role</h2><p>I joined The Dev Corporate. One of the first problems I worked on was deceptively simple. Two people want the last gift in a store. Who gets it?</p><p><a href="#reward-redemption">The last gift in the store →</a></p>
+</template><template id="page-year-2022">
+  <a href="#shelf" class="back">← All milestones</a><small>2022</small>
+  <h2 id="title">Finding a time</h2><p>At Nextbridge I built an interview scheduler. I also started mentoring junior engineers there. Getting time with a person matters on both sides of an interview.</p><p><a href="#interview-scheduling">Inside the scheduler →</a></p>
+</template><template id="page-year-2023">
+  <a href="#shelf" class="back">← All milestones</a><small>2023</small>
+  <h2 id="title">A much bigger index</h2><p>I joined Revcloud. My work there included searching a platform with over 800 million identities. The person sitting at the keyboard still expected an answer in half a second.</p><p><a href="#identity-search">How search worked →</a></p>
+</template><template id="page-year-2026">
+  <a href="#shelf" class="back">← All milestones</a><small>2026</small>
+  <h2 id="title">The other end of the line</h2><p>At Stealth Mode Startup, I led the work on chat and voice intake. A caller can’t see a loading spinner. Our first spoken word came in 0.9 seconds.</p><p><a href="#conversational-ai">Working with silence →</a></p>
+</template>
+<template id="page-horizon">
+  <h2 id="title">Behind the kite</h2>
+  <p>I want to build products of my own. Part of that is wanting more say over what I spend my time on.</p>
+  <p>The question I keep coming back to is what I’d do with that freedom. I’d like a student anywhere in Pakistan to have someone they can sit down with when they get stuck on their first program.</p>
+  <p><a href="#first-question">The cost of asking a first question →</a></p>
+</template>
+<template id="page-puzzle">
+  <h2 id="title">Route the packet</h2>
+  <p>Queue up a path from the green dot to the flag. Avoid the bricks. You have eight moves.</p>
+  <div class="circuit" role="img"></div>
+  <div class="commands" role="group" aria-label="Choose directions">
+    <button data-step="0" aria-label="Left">←</button><button data-step="1" aria-label="Up">↑</button><button data-step="2" aria-label="Down">↓</button><button data-step="3" aria-label="Right">→</button>
+  </div>
+  <output class="queue"></output>
+  <div class="commands"><button data-undo>Undo</button><button data-reset>Reset</button><button data-run>Run</button></div>
+</template>
 </body>
 </html>
